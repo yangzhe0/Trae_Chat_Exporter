@@ -6,6 +6,8 @@
 
 一个基于 Trae 远程调试页面的本地导出工具，适合保存长对话、整理聊天记录和做后续处理。
 
+![示例预览](./screenshots/sample-conversation-preview.svg)
+
 ## 适用环境
 
 - Windows 桌面版 Trae
@@ -20,6 +22,8 @@
   只保留核心正文，便于整理
 - `JSON`
   保留原始消息数据，便于二次处理
+
+示例输出见：[examples](./examples)
 
 ## 特性
 
@@ -63,6 +67,7 @@ powershell -ExecutionPolicy Bypass -File .\launch_trae_export.ps1
 - `launch_trae_export.ps1`：入口脚本
 - `trae_export_current_chat.py`：主导出程序
 - `requirements.txt`：Python 依赖
+- `examples/`：示例输出
 - `exports/`：导出结果目录
 
 ## 配置

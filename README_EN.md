@@ -8,7 +8,11 @@ Export the currently opened Trae conversation into:
 - `Markdown` for clean text review
 - `JSON` for post-processing
 
+Example outputs: [examples](./examples)
+
 A local exporter built on top of Trae's remote-debug page, designed for archiving long conversations and reusing chat data outside the app.
+
+![Preview](./screenshots/sample-conversation-preview.svg)
 
 ## Requirements
 
@@ -58,6 +62,7 @@ Usage:
 - `launch_trae_export.ps1`: entry script
 - `trae_export_current_chat.py`: main exporter
 - `requirements.txt`: Python dependencies
+- `examples/`: sample outputs
 - `exports/`: generated output files
 
 ## Configuration

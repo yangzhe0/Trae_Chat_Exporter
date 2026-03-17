@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Conversation</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7fb;
+      --panel: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --user: #dbeafe;
+      --assistant: #ffffff;
+    }
+    body {
+      margin: 0;
+      font: 14px/1.6 "Segoe UI", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    .title {
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    .msg {
+      display: flex;
+      margin: 14px 0;
+    }
+    .msg.user {
+      justify-content: flex-end;
+    }
+    .bubble {
+      max-width: 78%;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--assistant);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    .user .bubble {
+      background: var(--user);
+    }
+    .meta {
+      margin-bottom: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="title">Sample Conversation</div>
+
+    <div class="msg user">
+      <div class="bubble">
+        <div class="meta">You</div>
+        <div>我想把 Trae 的聊天记录导出来，最好保留阅读体验。</div>
+      </div>
+    </div>
+
+    <div class="msg assistant">
+      <div class="bubble">
+        <div class="meta">Builder</div>
+        <div>可以。你可以用远程调试方式读取当前打开的对话页面，然后导出为 HTML、Markdown 和 JSON。</div>
+      </div>
+    </div>
+
+    <div class="msg user">
+      <div class="bubble">
+        <div class="meta">You</div>
+        <div>我需要长对话也尽量导全。</div>
+      </div>
+    </div>
+
+    <div class="msg assistant">
+      <div class="bubble">
+        <div class="meta">Builder</div>
+        <div>可以通过历史预热和多轮滚动扫描来补齐虚拟列表中的消息，再把当前会话输出到本地文件。</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
