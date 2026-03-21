@@ -6,7 +6,7 @@
 
 一个基于 Trae 远程调试页面的本地导出工具，适合保存长对话、整理聊天记录和做后续处理。
 
-![示例预览](./screenshots/sample-conversation-preview.svg)
+![示例预览](./screenshots/sample-conversation-preview.png)
 
 ## 适用环境
 

@@ -12,7 +12,7 @@ Example outputs: [examples](./examples)
 
 A local exporter built on top of Trae's remote-debug page, designed for archiving long conversations and reusing chat data outside the app.
 
-![Preview](./screenshots/sample-conversation-preview.svg)
+![Preview](./screenshots/sample-conversation-preview.png)
 
 ## Requirements
 
